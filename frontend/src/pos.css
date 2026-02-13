@@ -1,0 +1,58 @@
+body {
+  background-color: #000;
+}
+
+.pos-wrapper {
+  min-height: 100vh;
+}
+
+.pos-screen {
+  background: #1c1f26;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+  width: 900px;
+}
+
+.pos-display {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.menu-card {
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.menu-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.hardware-box {
+  background: #2c2f36;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+.cash-drawer {
+  width: 300px;
+  height: 120px;
+}
+
+.scanner {
+  width: 120px;
+  height: 200px;
+}
+
+.footer-base {
+  background: #2c2f36;
+  border-radius: 12px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+}
